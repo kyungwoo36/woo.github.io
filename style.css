@@ -5,6 +5,137 @@ body {
   color: #eee;
   font-weight: 300;
 }
+/* 기본 스타일 */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #111;
+  color: #eee;
+  font-weight: 300;
+  scroll-behavior: smooth;
+}
+
+/* 헤더 */
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(8px);
+  z-index: 100;
+}
+
+.logo {
+  letter-spacing: 0.18em;
+  font-size: 14px;
+  font-weight: 300;
+}
+
+.nav a {
+  margin-left: 24px;
+  color: #eee;
+  text-decoration: none;
+  font-size: 14px;
+  letter-spacing: 0.15em;
+  font-weight: 300;
+}
+
+/* 섹션 */
+.section {
+  min-height: 100vh;
+  padding: 140px 40px 60px;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: 300;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #aaa;
+}
+
+/* WORKS */
+.works-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 32px;
+}
+
+.work-item {
+  background: #181818;
+  padding: 20px;
+  border: 1px solid #222;
+  border-radius: 6px;
+}
+
+.work-img {
+  width: 100%;
+  height: 220px;
+  background: #222; /* 이미지 없을 때 플레이스홀더 */
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+/* FOOTER */
+.footer {
+  padding: 20px 40px;
+  font-size: 12px;
+  color: #777;
+}
+
+/* 애니메이션 */
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 1.2s ease forwards;
+}
+
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 1.2s ease forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 반응형 */
+@media (max-width: 600px) {
+  .header {
+    padding: 16px 20px;
+  }
+
+  .section {
+    padding: 120px 20px 40px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+}
 
 .header {
   position: fixed;
