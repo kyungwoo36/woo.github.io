@@ -1,18 +1,19 @@
-/* 밝은 배경 */
+/* ===== 기본 설정 ===== */
 body {
   margin: 0;
   font-family: 'Inter', sans-serif;
-  background: #f5f5f5;
+  background: #f7f3ee; /* 아이보리 배경 */
   color: #222;
   font-weight: 300;
+  letter-spacing: 0.02em;
   scroll-behavior: smooth;
 }
 
-/* 로딩 화면 */
+/* ===== 로딩 화면 ===== */
 #loader {
   position: fixed;
   inset: 0;
-  background: #f5f5f5;
+  background: #f7f3ee;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -32,7 +33,7 @@ body {
   to { transform: rotate(360deg); }
 }
 
-/* 헤더 전체를 중앙 정렬 레이아웃으로 변경 */
+/* ===== 헤더 (닝센 스타일 중앙 정렬) ===== */
 .header {
   position: fixed;
   top: 0;
@@ -46,13 +47,13 @@ body {
 
 /* 로고 중앙 */
 .logo {
-  font-size: 20px;
+  font-size: 22px;
   font-weight: 300;
   letter-spacing: 0.18em;
   margin-bottom: 12px;
 }
 
-/* 메뉴 중앙 정렬 */
+/* 메뉴 중앙 */
 .nav {
   display: flex;
   justify-content: center;
@@ -68,14 +69,13 @@ body {
   font-weight: 300;
 }
 
-
-/* 섹션 */
-.contact-section {
-  padding: 120px 40px 120px; /* 위아래 여백 넉넉하게 */
-  min-height: auto; /* 100vh 강제 제거 */
+/* ===== 섹션 공통 ===== */
+.section {
+  min-height: 100vh;
+  padding: 180px 40px 120px; /* CONTACT 잘림 방지 */
 }
 
-/* HERO 패럴랙스 */
+/* ===== HERO 패럴랙스 ===== */
 .hero {
   display: flex;
   flex-direction: column;
@@ -83,102 +83,4 @@ body {
 }
 
 .parallax-text {
-  font-size: 56px;
-  font-weight: 300;
-}
-
-.parallax-sub {
-  font-size: 20px;
-  color: #555;
-}
-
-/* WORKS */
-.works-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 32px;
-}
-
-.work-item {
-  background: #fff;
-  padding: 20px;
-  border: 1px solid #ddd;
-  border-radius: 6px;
-}
-
-.work-img {
-  width: 100%;
-  height: 220px;
-  background: #ddd;
-  border-radius: 4px;
-  margin-bottom: 16px;
-}
-
-/* ABOUT 감각적 디자인 */
-.about-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 40px;
-}
-
-.about-highlight {
-  font-size: 24px;
-  line-height: 1.5;
-  font-weight: 300;
-  color: #333;
-}
-
-/* CONTACT 폼 */
-.contact-form {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  max-width: 400px;
-}
-
-.contact-form input,
-.contact-form textarea {
-  padding: 12px;
-  border: 1px solid #ccc;
-  border-radius: 6px;
-  font-family: inherit;
-}
-
-.contact-form button {
-  padding: 12px;
-  border: none;
-  background: #222;
-  color: #fff;
-  border-radius: 6px;
-  cursor: pointer;
-}
-
-/* 페이지 전환 페이드 */
-.fade-section {
-  opacity: 0;
-  transform: translateY(20px);
-  transition: all 1s ease;
-}
-
-.fade-section.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* 반응형 */
-@media (max-width: 600px) {
-  .section {
-    padding: 140px 20px 80px;
-  }
-
-  .about-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .parallax-text {
-    font-size: 42px;
-  }
-}
-
-아직도 오른쪽 상단에 메뉴중 CONTECT 가 CON까지만 보이는데
-위 css파일 수정해줘
+  font-size: 
