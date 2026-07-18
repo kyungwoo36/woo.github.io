@@ -62,9 +62,9 @@ body {
 }
 
 /* 섹션 */
-.section {
-  min-height: 100vh;
-  padding: 160px 40px 100px;
+.contact-section {
+  padding: 120px 40px 120px; /* 위아래 여백 넉넉하게 */
+  min-height: auto; /* 100vh 강제 제거 */
 }
 
 /* HERO 패럴랙스 */
